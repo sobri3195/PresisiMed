@@ -1,0 +1,10 @@
+window:
+  title: PresisiMed - 7-Axis Surgical Robotics Simulation Platform
+  width: 1180
+  height: 760
+controls:
+  trajectory_step_ms: 45
+  default_mode: Manual Joint Control
+warnings:
+  clinical_notice: PresisiMed is a non-clinical simulation and education prototype only.
+

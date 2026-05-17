@@ -1,0 +1,11 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('PresisiMed placeholder STEP - non-clinical prototype concept'),'1');
+FILE_NAME('base_plate.step','2026-05-18',('PresisiMed'),('PresisiMed'),'PresisiMed','PresisiMed','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN_CC2'));
+ENDSEC;
+DATA;
+#1=PRODUCT('PRESISIMED_BASE_PLATE_PLACEHOLDER','Non-clinical placeholder','Concept only',());
+ENDSEC;
+END-ISO-10303-21;
+

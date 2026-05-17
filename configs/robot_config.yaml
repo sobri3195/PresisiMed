@@ -1,0 +1,61 @@
+name: PresisiMed
+tagline: 7-Axis Surgical Robotics Simulation Platform
+description: Non-clinical 7-axis surgical robotics simulation prototype for education and research.
+units:
+  length: meter
+  angle: radian
+dh_parameters:
+  - name: J1 base yaw
+    a: 0.0
+    alpha: 1.57079632679
+    d: 0.180
+    theta_offset: 0.0
+    limits_rad: {min: -2.9, max: 2.9}
+    dynamics: {max_velocity: 0.70, max_acceleration: 1.20, max_jerk: 4.0}
+  - name: J2 shoulder pitch
+    a: 0.0
+    alpha: -1.57079632679
+    d: 0.0
+    theta_offset: 0.0
+    limits_rad: {min: -1.8, max: 1.8}
+    dynamics: {max_velocity: 0.60, max_acceleration: 1.00, max_jerk: 3.5}
+  - name: J3 shoulder roll
+    a: 0.320
+    alpha: 1.57079632679
+    d: 0.0
+    theta_offset: 0.0
+    limits_rad: {min: -2.4, max: 2.4}
+    dynamics: {max_velocity: 0.65, max_acceleration: 1.10, max_jerk: 3.5}
+  - name: J4 elbow pitch
+    a: 0.0
+    alpha: -1.57079632679
+    d: 0.300
+    theta_offset: 0.0
+    limits_rad: {min: -2.2, max: 2.2}
+    dynamics: {max_velocity: 0.65, max_acceleration: 1.10, max_jerk: 3.5}
+  - name: J5 wrist yaw
+    a: 0.0
+    alpha: 1.57079632679
+    d: 0.0
+    theta_offset: 0.0
+    limits_rad: {min: -2.9, max: 2.9}
+    dynamics: {max_velocity: 0.85, max_acceleration: 1.40, max_jerk: 4.5}
+  - name: J6 wrist pitch
+    a: 0.0
+    alpha: -1.57079632679
+    d: 0.180
+    theta_offset: 0.0
+    limits_rad: {min: -2.0, max: 2.0}
+    dynamics: {max_velocity: 0.85, max_acceleration: 1.40, max_jerk: 4.5}
+  - name: J7 tool roll
+    a: 0.0
+    alpha: 0.0
+    d: 0.110
+    theta_offset: 0.0
+    limits_rad: {min: -3.1, max: 3.1}
+    dynamics: {max_velocity: 1.00, max_acceleration: 1.60, max_jerk: 5.0}
+postures:
+  home: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  calibration: [0.0, -0.4, 0.25, -0.7, 0.0, 0.45, 0.0]
+  safe_standby: [0.0, -0.65, 0.0, -1.0, 0.0, 0.7, 0.0]
+

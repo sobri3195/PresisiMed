@@ -1,0 +1,9 @@
+joint_limits:
+  J1: {min_rad: -2.9, max_rad: 2.9, max_velocity: 0.70, max_acceleration: 1.20, max_jerk: 4.0}
+  J2: {min_rad: -1.8, max_rad: 1.8, max_velocity: 0.60, max_acceleration: 1.00, max_jerk: 3.5}
+  J3: {min_rad: -2.4, max_rad: 2.4, max_velocity: 0.65, max_acceleration: 1.10, max_jerk: 3.5}
+  J4: {min_rad: -2.2, max_rad: 2.2, max_velocity: 0.65, max_acceleration: 1.10, max_jerk: 3.5}
+  J5: {min_rad: -2.9, max_rad: 2.9, max_velocity: 0.85, max_acceleration: 1.40, max_jerk: 4.5}
+  J6: {min_rad: -2.0, max_rad: 2.0, max_velocity: 0.85, max_acceleration: 1.40, max_jerk: 4.5}
+  J7: {min_rad: -3.1, max_rad: 3.1, max_velocity: 1.00, max_acceleration: 1.60, max_jerk: 5.0}
+
